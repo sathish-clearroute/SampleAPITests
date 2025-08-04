@@ -1,0 +1,14 @@
+{
+    "github_config": {
+        "repo_link": "",
+        "baseline_branch": "",
+        "target_branch": "",
+        "token": ""
+    },
+    "ai_config": {
+        "api_provider_type": "OpenAI Compatible",
+        "base_url": "https://api.dev.halo.engineer/v1/ai",
+        "api_key": "",
+        "model": ""
+    }
+}
